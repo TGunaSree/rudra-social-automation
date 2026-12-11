@@ -2,6 +2,10 @@
 
 Built for the **RUDRA Omniverse Pvt. Limited** technical evaluation.
 
+- **Live Web Application:** https://web-production-17d47d0e.up.railway.app
+- **Live API Healthcheck:** https://rudra-social-automation-production.up.railway.app/api/health
+- **Demo Evaluator Login:** `demo@rudraomniverse.com` / `DemoPass123!` *(or click **Fill Demo Credentials** on `/login`)*
+
 A full-stack AI-powered social media content generation, fact-grounded claim validation, human-in-the-loop approval, and reliable BullMQ background publishing platform targeting **Facebook** and **Instagram**.
 
 ---
