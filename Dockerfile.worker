@@ -4,7 +4,9 @@ WORKDIR /app
 COPY package.json package-lock.json* tsconfig.base.json ./
 COPY prisma ./prisma
 COPY packages/shared/package.json ./packages/shared/
+COPY apps/api/package.json ./apps/api/
 COPY apps/worker/package.json ./apps/worker/
+COPY apps/web/package.json ./apps/web/
 
 RUN npm install --workspace=@rudra/shared --workspace=@rudra/worker --include-workspace-root
 

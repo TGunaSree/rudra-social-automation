@@ -5,6 +5,8 @@ COPY package.json package-lock.json* tsconfig.base.json ./
 COPY prisma ./prisma
 COPY packages/shared/package.json ./packages/shared/
 COPY apps/api/package.json ./apps/api/
+COPY apps/worker/package.json ./apps/worker/
+COPY apps/web/package.json ./apps/web/
 
 RUN npm install --workspace=@rudra/shared --workspace=@rudra/api --include-workspace-root
 
@@ -15,4 +17,4 @@ RUN npx prisma generate
 RUN npm run build --workspace=@rudra/shared && npm run build --workspace=@rudra/api
 
 EXPOSE 4000
-CMD ["sh", "-c", "npx prisma db push && npx tsx prisma/seed.ts && node apps/api/dist/server.js"]
+CMD ["sh", "-c", "npx prisma db push --skip-generate && npx tsx prisma/seed.ts && node apps/api/dist/server.js"]
